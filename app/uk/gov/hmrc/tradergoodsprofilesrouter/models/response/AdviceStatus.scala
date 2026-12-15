@@ -16,21 +16,31 @@
 
 package uk.gov.hmrc.tradergoodsprofilesrouter.models.response
 
-import enumeratum.{EnumEntry, PlayEnum}
+import play.api.libs.json._
 
-sealed abstract class AdviceStatus(override val entryName: String) extends EnumEntry
+enum AdviceStatus(val value: String) {
+  case NotRequested extends AdviceStatus("Not Requested")
+  case Requested extends AdviceStatus("Requested")
+  case InProgress extends AdviceStatus("In progress")
+  case InformationRequested extends AdviceStatus("Information Requested")
+  case AdviceRequestWithdrawn extends AdviceStatus("Advice request withdrawn")
+  case AdviceProvided extends AdviceStatus("Advice Provided")
+  case AdviceNotProvided extends AdviceStatus("Advice not provided")
+}
 
-object AdviceStatus extends PlayEnum[AdviceStatus] {
+object AdviceStatus {
 
   val AllowedAdviceStatuses: Seq[AdviceStatus] = Seq(NotRequested, AdviceRequestWithdrawn, AdviceNotProvided)
 
-  override val values: IndexedSeq[AdviceStatus] = findValues
-
-  case object NotRequested extends AdviceStatus("Not Requested")
-  case object Requested extends AdviceStatus("Requested")
-  case object InProgress extends AdviceStatus("In progress")
-  case object InformationRequested extends AdviceStatus("Information Requested")
-  case object AdviceRequestWithdrawn extends AdviceStatus("Advice request withdrawn")
-  case object AdviceProvided extends AdviceStatus("Advice Provided")
-  case object AdviceNotProvided extends AdviceStatus("Advice not provided")
+  implicit val format: Format[AdviceStatus] = Format(
+    Reads {
+      case JsString(value) =>
+        values.find(_.value == value) match {
+          case Some(status) => JsSuccess(status)
+          case None => JsError("error.expected.validenumvalue")
+        }
+      case _ => JsError("error.expected.enumstring")
+    },
+    Writes(status => JsString(status.value))
+  )
 }

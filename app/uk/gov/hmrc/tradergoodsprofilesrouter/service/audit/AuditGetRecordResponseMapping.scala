@@ -34,7 +34,7 @@ trait AuditGetRecordResponseMapping {
     val adviceStatus =
       records
         .groupBy(_.adviceStatus)
-        .collect { case (k, v) => k.entryName -> v.length }
+        .collect { case (k, v) => k.value -> v.length }
 
     Option.when(adviceStatus.nonEmpty)(adviceStatus)
   }

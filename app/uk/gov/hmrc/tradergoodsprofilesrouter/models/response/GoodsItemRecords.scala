@@ -150,7 +150,7 @@ object GoodsItemRecords extends NiphlNumberFilter {
       case AccreditationStatus.Approved  => AdviceStatus.AdviceProvided
       case AccreditationStatus.Rejected  => AdviceStatus.AdviceNotProvided
       case AccreditationStatus.Withdrawn => AdviceStatus.AdviceRequestWithdrawn
-      case _                             => AdviceStatus.withName(accreditationStatus.entryName)
+      case _                             => AdviceStatus.valueOf(accreditationStatus.value)
     }
 
 }
