@@ -90,7 +90,7 @@ class CreateRecordControllerSpec extends PlaySpec with MockitoSugar with BeforeA
         .withBody(createRecordRequestData)
         .withHeaders(validHeaders.filterNot { case (name, _) => name.equalsIgnoreCase("Accept") }: _*)
 
-      val result  = sut.create("eori")(request)
+      val result = sut.create("eori")(request)
 
       status(result) mustBe BAD_REQUEST
 

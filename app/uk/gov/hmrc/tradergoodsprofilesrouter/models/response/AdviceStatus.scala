@@ -37,9 +37,9 @@ object AdviceStatus {
       case JsString(value) =>
         values.find(_.value == value) match {
           case Some(status) => JsSuccess(status)
-          case None => JsError("error.expected.validenumvalue")
+          case None         => JsError("error.expected.validenumvalue")
         }
-      case _ => JsError("error.expected.enumstring")
+      case _               => JsError("error.expected.enumstring")
     },
     Writes(status => JsString(status.value))
   )
