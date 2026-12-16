@@ -202,13 +202,28 @@ object ValidationRules {
     "/category"                                   -> (InvalidCategoryCode, InvalidCategory),
     "/assessments/assessmentId"                   -> (InvalidOrMissingAssessmentIdCode, InvalidOrMissingAssessmentId),
     "/assessments/primaryCategory"                -> (InvalidAssessmentPrimaryCategoryCode, InvalidAssessmentPrimaryCategory),
-    "/assessments/condition/type"                 -> (InvalidAssessmentPrimaryCategoryConditionTypeCode, InvalidAssessmentPrimaryCategoryConditionType),
-    "/assessments/condition/conditionId"          -> (InvalidAssessmentPrimaryCategoryConditionIdCode, InvalidAssessmentPrimaryCategoryConditionId),
-    "/assessments/condition/conditionDescription" -> (InvalidAssessmentPrimaryCategoryConditionDescriptionCode, InvalidAssessmentPrimaryCategoryConditionDescription),
-    "/assessments/condition/conditionTraderText"  -> (InvalidAssessmentPrimaryCategoryConditionTraderTextCode, InvalidAssessmentPrimaryCategoryConditionTraderText),
+    "/assessments/condition/type"                 -> (
+      InvalidAssessmentPrimaryCategoryConditionTypeCode,
+      InvalidAssessmentPrimaryCategoryConditionType
+    ),
+    "/assessments/condition/conditionId"          -> (
+      InvalidAssessmentPrimaryCategoryConditionIdCode,
+      InvalidAssessmentPrimaryCategoryConditionId
+    ),
+    "/assessments/condition/conditionDescription" -> (
+      InvalidAssessmentPrimaryCategoryConditionDescriptionCode,
+      InvalidAssessmentPrimaryCategoryConditionDescription
+    ),
+    "/assessments/condition/conditionTraderText"  -> (
+      InvalidAssessmentPrimaryCategoryConditionTraderTextCode,
+      InvalidAssessmentPrimaryCategoryConditionTraderText
+    ),
     "/supplementaryUnit"                          -> (InvalidOrMissingSupplementaryUnitCode, InvalidOrMissingSupplementaryUnit),
     "/measurementUnit"                            -> (InvalidOrMissingMeasurementUnitCode, InvalidOrMissingMeasurementUnit),
-    "/comcodeEffectiveFromDate"                   -> (InvalidOrMissingComcodeEffectiveFromDateCode, InvalidOrMissingComcodeEffectiveFromDate),
+    "/comcodeEffectiveFromDate"                   -> (
+      InvalidOrMissingComcodeEffectiveFromDateCode,
+      InvalidOrMissingComcodeEffectiveFromDate
+    ),
     "/comcodeEffectiveToDate"                     -> (InvalidOrMissingComcodeEffectiveToDateCode, InvalidOrMissingComcodeEffectiveToDate),
     "/requestorName"                              -> (InvalidMissingRequestorNameCode, InvalidOrMissingRequestorName),
     "/requestorEmail"                             -> (InvalidMissingRequestorEmailCode, InvalidOrMissingRequestorEmail),
@@ -228,13 +243,28 @@ object ValidationRules {
     "/category"                                   -> (InvalidCategoryCode, InvalidCategory),
     "/assessments/assessmentId"                   -> (InvalidOrMissingAssessmentIdCode, InvalidOrMissingAssessmentId),
     "/assessments/primaryCategory"                -> (InvalidAssessmentPrimaryCategoryCode, InvalidAssessmentPrimaryCategory),
-    "/assessments/condition/type"                 -> (InvalidAssessmentPrimaryCategoryConditionTypeCode, InvalidAssessmentPrimaryCategoryConditionType),
-    "/assessments/condition/conditionId"          -> (InvalidAssessmentPrimaryCategoryConditionIdCode, InvalidAssessmentPrimaryCategoryConditionId),
-    "/assessments/condition/conditionDescription" -> (InvalidAssessmentPrimaryCategoryConditionDescriptionCode, InvalidAssessmentPrimaryCategoryConditionDescription),
-    "/assessments/condition/conditionTraderText"  -> (InvalidAssessmentPrimaryCategoryConditionTraderTextCode, InvalidAssessmentPrimaryCategoryConditionTraderText),
+    "/assessments/condition/type"                 -> (
+      InvalidAssessmentPrimaryCategoryConditionTypeCode,
+      InvalidAssessmentPrimaryCategoryConditionType
+    ),
+    "/assessments/condition/conditionId"          -> (
+      InvalidAssessmentPrimaryCategoryConditionIdCode,
+      InvalidAssessmentPrimaryCategoryConditionId
+    ),
+    "/assessments/condition/conditionDescription" -> (
+      InvalidAssessmentPrimaryCategoryConditionDescriptionCode,
+      InvalidAssessmentPrimaryCategoryConditionDescription
+    ),
+    "/assessments/condition/conditionTraderText"  -> (
+      InvalidAssessmentPrimaryCategoryConditionTraderTextCode,
+      InvalidAssessmentPrimaryCategoryConditionTraderText
+    ),
     "/supplementaryUnit"                          -> (InvalidOrMissingSupplementaryUnitCode, InvalidOrMissingSupplementaryUnit),
     "/measurementUnit"                            -> (InvalidOrMissingMeasurementUnitCode, InvalidOrMissingMeasurementUnit),
-    "/comcodeEffectiveFromDate"                   -> (InvalidOrMissingComcodeEffectiveFromDateCode, InvalidOrMissingOptionalComcodeEffectiveFromDate),
+    "/comcodeEffectiveFromDate"                   -> (
+      InvalidOrMissingComcodeEffectiveFromDateCode,
+      InvalidOrMissingOptionalComcodeEffectiveFromDate
+    ),
     "/comcodeEffectiveToDate"                     -> (InvalidOrMissingComcodeEffectiveToDateCode, InvalidOrMissingComcodeEffectiveToDate),
     "/requestorName"                              -> (InvalidOrMissingRequestorNameCode, InvalidOrMissingRequestorName),
     "/requestorEmail"                             -> (InvalidOrMissingRequestorEmailCode, InvalidOrMissingRequestorEmail)

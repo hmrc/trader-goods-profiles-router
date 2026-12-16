@@ -77,13 +77,13 @@ class RemoveRecordConnectorSpec extends BaseConnectorSpec {
 
     val capturedHeaders = headersCaptor.getValue
 
-    capturedHeaders    must contain allOf (
+    capturedHeaders must contain allOf (
       "X-Correlation-ID" -> correlationId,
       "X-Forwarded-Host" -> "MDTP",
       "Authorization"    -> "Bearer dummyRecordRemoveBearerToken"
     )
 
-    capturedHeaders    must not contain ("X-Client-ID" -> "TSS")
+    capturedHeaders must not contain ("X-Client-ID" -> "TSS")
 
     val jsonCaptor: ArgumentCaptor[JsValue] = ArgumentCaptor.forClass(classOf[JsValue])
     verify(requestBuilder).withBody(jsonCaptor.capture())(any(), any(), any())
